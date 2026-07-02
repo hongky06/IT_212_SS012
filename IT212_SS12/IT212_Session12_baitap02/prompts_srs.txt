@@ -1,0 +1,25 @@
+Prompt 1: Sinh tài liệu SRS phần 1 & 2
+"Đóng vai Senior Business Analyst, hãy dựa vào kết quả Phân tích nghiệp vụ hệ thống eKYC ABC Bank đã làm ở Bài 01 để viết tài liệu Software Requirements Specification (SRS) theo chuẩn IEEE. Trước tiên, hãy viết Phần 1 và Phần 2 với cấu trúc sau:
+Phần 1: Introduction (Giới thiệu chung)
+- Purpose (Mục đích tài liệu)
+- Scope (Phạm vi hệ thống eKYC)
+- Definitions, Acronyms (Các thuật ngữ: eKYC, OCR, Liveness Check, CIF...)
+Phần 2: Overall Description (Mô tả tổng quan)
+- Product Perspective (Góc nhìn sản phẩm)
+- User Classes and Characteristics (Đặc điểm người dùng)
+- Constraints (Các giới hạn về luật pháp, công nghệ)."
+
+Prompt 2: Sinh tài liệu SRS phần 3 & 4
+"Tiếp tục tài liệu SRS với Phần 3 và Phần 4:
+Phần 3: Specific Functional Requirements (Yêu cầu chức năng chi tiết). Phải chia thành các module: 
+- Đăng ký tài khoản (OTP)
+- Upload & Đọc CCCD (OCR)
+- Xác thực khuôn mặt (Liveness Check & Face Matching)
+- Kích hoạt tài khoản (Tạo CIF & Account).
+Phần 4: Non-Functional Requirements (Yêu cầu phi chức năng). Cần chỉ rõ các tiêu chuẩn về: 
+- Security (Bảo mật dữ liệu cá nhân, mã hóa)
+- Performance (Thời gian phản hồi API, OCR/Liveness)
+- Availability (Tính sẵn sàng của hệ thống)."
+
+Prompt 3: Vẽ sơ đồ Use Case (Mermaid)
+"Cuối cùng, bổ sung Phần 5: Visual Diagram. Hãy sinh mã Mermaid (Use Case Diagram) mô tả toàn bộ luồng thao tác tương tác giữa User (Khách hàng) và System (Hệ thống eKYC, Core Banking) trong quá trình mở tài khoản này."

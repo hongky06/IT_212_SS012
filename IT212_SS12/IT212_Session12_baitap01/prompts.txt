@@ -1,0 +1,14 @@
+Prompt 1: Thiết lập vai trò và Phân tích hệ thống
+"Hãy đóng vai một Senior Business Analyst có 10 năm kinh nghiệm trong lĩnh vực FinTech/Ngân hàng số. Ngân hàng số ABC Bank đang muốn số hóa hoàn toàn quy trình mở thẻ qua eKYC với mục tiêu 'Zero manual operation'. Luồng cơ bản: Khách hàng tải app -> Đăng ký thông tin cơ bản -> Chụp ảnh 2 mặt CCCD -> Quét khuôn mặt (Liveness check) -> Hệ thống đối chiếu dữ liệu -> Cấp số tài khoản tự động nếu hợp lệ.
+
+Hãy phân tích hệ thống này và trả về chi tiết các thành phần sau:
+1. Actors (Các tác nhân tham gia hệ thống).
+2. Business Flow (Luồng nghiệp vụ từng bước).
+3. Functional Requirements (Yêu cầu chức năng).
+4. Non-Functional Requirements (Yêu cầu phi chức năng: bảo mật, hiệu năng...).
+5. Assumptions & Business Rules (Giả định và Quy tắc nghiệp vụ của ngân hàng)."
+
+Prompt 2: Chuyển đổi Artifacts (User Story & Use Case)
+"Dựa trên kết quả phân tích hệ thống eKYC vừa thực hiện, hãy tiếp tục sinh ra:
+1. Danh sách User Story (Viết theo chuẩn 'As a... I want to... So that...') bao phủ toàn bộ luồng nghiệp vụ.
+2. Danh sách Use Case cho hệ thống eKYC này."
